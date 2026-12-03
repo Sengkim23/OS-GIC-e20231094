@@ -1,0 +1,18 @@
+PLUS EXERCISE
+
+I removed only Worker B's join and ran the program three times.
+
+Run 1: B result = 40
+Run 2: B result = 40
+Run 3: B result = 40
+
+Without joining Worker B, main may print B's final result (40) if B finishes before main reads b.result. It may print a smaller value if B is still working.
+
+
+CHALLENGE
+
+The final shared value is 1, not 2.
+
+Both workers read the initial value 0. Worker A adds 1 and writes 1. Worker B also adds 1 to its old value 0 and writes 1.
+
+Line 5 (B,write) overwrites Worker A's update. This is called a lost update.
